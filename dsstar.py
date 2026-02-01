@@ -16,7 +16,12 @@ from provider import ModelProvider, GeminiProvider, OllamaProvider, OpenAIProvid
 # CONFIGURATION & PROMPT TEMPLATES
 # =============================================================================
 
-with open("prompt.yaml", "r") as f:
+# =============================================================================
+# CONFIGURATION & PROMPT TEMPLATES
+# =============================================================================
+
+BASE_DIR = Path(__file__).parent
+with open(BASE_DIR / "prompt.yaml", "r") as f:
     PROMPT_TEMPLATES = yaml.safe_load(f)
 
 @dataclass
